@@ -75,7 +75,35 @@ None currently — requirements are clear, roadmap is defined.
 
 ## Blockers
 
-None — ready to begin Phase 1.
+**Phase 0 Discovery:** Existing codebase has 52 token purity violations (hardcoded values) that need fixing before Phase 1 execution.
+
+**Action Required:** Token gap remediation needed:
+1. Add missing shadow, gradient, and SVG stroke tokens to `tokens.css`
+2. Replace 52 hardcoded hex/opacity/px values in `showcase.css` with token references
+3. Refactor inline styles in `App.tsx` to use CSS classes
+4. Consolidate duplicate CSS rules
+
+**Estimated Effort:** ~9 hours of refactoring
+
+See: `.planning/PHASE-0-CODE-REVIEW.md` for full analysis.
+
+---
+
+## Code Review Summary
+
+**Token Purity:** 85% compliant (15 violations)
+
+**Critical Issues:**
+- 52 hardcoded values (hex colors, px values, opacity)
+- Missing shadow tokens
+- Inline styles bypassing tokens
+- Duplicate CSS rules
+
+**Good News:**
+- Token system architecture is excellent
+- Theme toggle works perfectly
+- Component structure is solid
+- All spacing/typography mostly token-based
 
 ---
 *Last updated: 2025-01-10 after project initialization*
