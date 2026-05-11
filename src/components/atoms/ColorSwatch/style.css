@@ -1,0 +1,63 @@
+.swatch {
+  border-radius: var(--radius-md);
+  padding: var(--spacing-inset-xs) var(--spacing-inset-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: var(--spacing-layout-2xl);
+  position: relative;
+  transition: transform 0.1s;
+}
+
+.swatch:hover {
+  transform: scale(1.02);
+}
+
+.swatch-label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-gap-2xs);
+}
+
+.swatch-label--dark {
+  color: var(--primitives-color-grey-900);
+}
+
+.swatch-label--light {
+  color: var(--primitives-color-grey-50);
+}
+
+.swatch-name {
+  font-size: var(--typography-font-size-caption-sm);
+  font-weight: var(--typography-font-weight-label);
+  opacity: 0.8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.swatch-value {
+  font-size: var(--typography-font-size-caption-sm);
+  font-weight: 500;
+  opacity: 0.7;
+  font-family: var(--typography-font-family-code);
+}
+
+.swatch-copy {
+  font-size: var(--typography-font-size-caption-sm);
+  font-family: var(--typography-font-family-code);
+  opacity: 0;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: var(--spacing-inset-2xs) 0;
+  text-align: left;
+  transition: opacity 0.15s;
+}
+
+.swatch:hover .swatch-copy {
+  opacity: 0.6;
+}
+
+.swatch:hover .swatch-copy:hover {
+  opacity: 1;
+}
