@@ -90,6 +90,10 @@ function SpacingGroup({ title, entries, shape }: { title: string; entries: [stri
   )
 }
 
+/**
+ * Displays all spacing tokens grouped by category (inset, gap, stack, layout)
+ * with SVG shape visualizations showing relative sizes.
+ */
 export const SpacingShowcase = memo(function SpacingShowcase() {
   const insetEntries = Object.entries(spacing).filter(([k]) => k.startsWith('inset-'))
   const gapEntries = Object.entries(spacing).filter(([k]) => k.startsWith('gap-'))
@@ -106,6 +110,9 @@ export const SpacingShowcase = memo(function SpacingShowcase() {
   )
 })
 
+/**
+ * Displays all border radius tokens as squares with the corresponding radius applied.
+ */
 export const RadiusShowcase = memo(function RadiusShowcase() {
   return (
     <div className="radius-showcase">
@@ -120,6 +127,9 @@ export const RadiusShowcase = memo(function RadiusShowcase() {
   )
 })
 
+/**
+ * Displays all opacity tokens over a checkerboard pattern to visualize transparency.
+ */
 export const OpacityShowcase = memo(function OpacityShowcase() {
   return (
     <div className="opacity-showcase">
@@ -136,6 +146,9 @@ export const OpacityShowcase = memo(function OpacityShowcase() {
   )
 })
 
+/**
+ * Displays all border width tokens as boxes with the corresponding border thickness.
+ */
 export const BorderWidthShowcase = memo(function BorderWidthShowcase() {
   return (
     <div className="border-width-showcase">
@@ -150,6 +163,9 @@ export const BorderWidthShowcase = memo(function BorderWidthShowcase() {
   )
 })
 
+/**
+ * Displays all blur tokens as colored boxes with the corresponding blur filter applied.
+ */
 export const BlurShowcase = memo(function BlurShowcase() {
   return (
     <div className="blur-showcase">

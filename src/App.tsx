@@ -34,6 +34,7 @@ const navItems: { id: SectionId; label: string }[] = [
   { id: 'blur', label: 'Blur' },
 ]
 
+/** Light/dark theme toggle button group. */
 function ThemeToggle({ theme, onToggle }: { theme: Theme; onToggle: (t: Theme) => void }) {
   return (
     <div className="theme-toggle">
@@ -47,6 +48,7 @@ function ThemeToggle({ theme, onToggle }: { theme: Theme; onToggle: (t: Theme) =
   )
 }
 
+/** Toast notification shown briefly after copying a token value. */
 function Toast({ message }: { message: string }) {
   return (
     <div className="toast" role="status" aria-live="polite">
@@ -56,6 +58,9 @@ function Toast({ message }: { message: string }) {
   )
 }
 
+/**
+ * Root showcase application — renders token sections with navigation, theme toggle, and copy-to-clipboard.
+ */
 export default function App() {
   const { theme, setTheme } = useTheme()
   const { copied, copy } = useClipboard()
@@ -112,7 +117,7 @@ export default function App() {
               )
             })}
 
-            <h2 className="section-heading" style={{ marginTop: 'var(--spacing-layout-lg)' }}>
+            <h2 className="section-heading section-heading--spaced">
               Primitive Color Scales
             </h2>
             {scaleOrder.map((scaleName) => {

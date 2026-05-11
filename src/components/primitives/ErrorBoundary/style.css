@@ -1,0 +1,55 @@
+.error-boundary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: var(--spacing-inset-xl);
+  background: var(--color-background-page);
+  font-family: var(--typography-font-family-body);
+}
+
+.error-boundary-content {
+  text-align: center;
+  max-width: var(--responsive-md-container-max-width);
+  padding: var(--spacing-inset-2xl);
+  background: var(--color-background-surface-primary);
+  border-radius: var(--radius-xl);
+  border: var(--border-width-default) solid var(--color-border-error-subtle);
+  box-shadow: var(--shadow-lg);
+}
+
+.error-boundry-title {
+  font-size: var(--typography-font-size-heading-md);
+  font-weight: var(--typography-font-weight-heading-strong);
+  color: var(--color-text-error);
+  margin: 0 0 var(--spacing-stack-sm);
+}
+
+.error-boundary-message {
+  font-size: var(--typography-font-size-body-md);
+  color: var(--color-text-secondary);
+  margin: 0 0 var(--spacing-stack-lg);
+  font-family: var(--typography-font-family-code);
+  word-break: break-word;
+}
+
+.error-boundary-retry {
+  padding: var(--spacing-inset-sm) var(--spacing-inset-lg);
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--color-background-brand);
+  color: var(--color-text-on_brand-primary);
+  font-size: var(--typography-font-size-label-md);
+  font-weight: var(--typography-font-weight-label);
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.error-boundary-retry:hover {
+  background: var(--color-background-brand-hover);
+}
+
+.error-boundary-retry:active {
+  background: var(--color-background-brand-active);
+}

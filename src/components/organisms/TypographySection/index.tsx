@@ -7,11 +7,21 @@ import {
 
 type TypoVariant = 'default' | 'desktop' | 'mobile'
 
+/** Props for the TypographySection component. */
 interface TypographySectionProps {
+  /** Active typography variant to display. */
   variant: TypoVariant
+  /** Callback when the user switches variants. */
   onVariantChange: (v: TypoVariant) => void
 }
 
+/**
+ * Displays typography tokens organized into font families, type scale table, and font weights.
+ * Supports switching between default, desktop, and mobile variant scales.
+ *
+ * @example
+ * <TypographySection variant="desktop" onVariantChange={setVariant} />
+ */
 export const TypographySection = memo(function TypographySection({ variant, onVariantChange }: TypographySectionProps) {
   const typoMap = variant === 'desktop' ? typographyDesktop : variant === 'mobile' ? typographyMobile : typography
 

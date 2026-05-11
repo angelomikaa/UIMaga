@@ -1,13 +1,24 @@
 import { memo } from 'react'
 import { ColorSwatch } from '../../atoms/ColorSwatch'
 
+/** Props for the SemanticSection component. */
 interface SemanticSectionProps {
+  /** Section heading (e.g. "Background", "Text"). */
   title: string
+  /** List of semantic token keys to display. */
   tokens: string[]
+  /** Map of token key → hex value for the current theme. */
   colors: Record<string, string>
+  /** Copy-to-clipboard handler. */
   onCopy: (text: string) => void
 }
 
+/**
+ * Renders a group of semantic color tokens, automatically subgrouped by prefix.
+ *
+ * @example
+ * <SemanticSection title="Background" tokens={['background-brand', 'background-error']} colors={colors} onCopy={copy} />
+ */
 export const SemanticSection = memo(function SemanticSection({ title, tokens, colors, onCopy }: SemanticSectionProps) {
   const grouped: Record<string, Record<string, string>> = {}
   for (const token of tokens) {
@@ -39,12 +50,22 @@ export const SemanticSection = memo(function SemanticSection({ title, tokens, co
   )
 })
 
+/** Props for the PrimitiveScaleRow component. */
 interface PrimitiveScaleRowProps {
+  /** Scale name (e.g. "grey", "brand"). */
   title: string
+  /** Map of scale step → hex value. */
   entries: Record<string, string>
+  /** Copy-to-clipboard handler. */
   onCopy: (text: string) => void
 }
 
+/**
+ * Renders a row of primitive color scale swatches (e.g. grey-0 through grey-1000).
+ *
+ * @example
+ * <PrimitiveScaleRow title="brand" entries={primitivesColorScales.brand} onCopy={copy} />
+ */
 export const PrimitiveScaleRow = memo(function PrimitiveScaleRow({ title, entries, onCopy }: PrimitiveScaleRowProps) {
   return (
     <div className="scale-row">

@@ -48,6 +48,10 @@ function Glow() {
   return <div className="showcase-ambient-glow" aria-hidden="true" />
 }
 
+/**
+ * Decorative SVG backgrounds (arcs, diagonals, rings, glow) rendered behind the showcase content.
+ * Uses only token-based colors and stroke widths. Purely visual — marked `aria-hidden`.
+ */
 export const AmbientBackgrounds = memo(function AmbientBackgrounds() {
   return (
     <div className="showcase-ambient" aria-hidden="true">

@@ -1,7 +1,15 @@
 import { useState, useEffect } from 'react'
 
+/** Light or dark theme variant. */
 export type Theme = 'light' | 'dark'
 
+/**
+ * Hook for managing light/dark theme with localStorage persistence and system preference detection.
+ *
+ * @example
+ * const { theme, setTheme } = useTheme()
+ * // theme persists across reloads, respects prefers-color-scheme on first load
+ */
 export function useTheme() {
   const [theme, setTheme] = useState<Theme>(() => {
     const saved = localStorage.getItem('uimaga-theme')

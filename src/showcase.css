@@ -326,6 +326,10 @@
   letter-spacing: -0.3px;
 }
 
+.section-heading--spaced {
+  margin-top: var(--spacing-layout-lg);
+}
+
 .section-title {
   font-size: var(--typography-font-size-label-lg);
   font-weight: var(--typography-font-weight-title);
@@ -759,6 +763,7 @@
 .border-width-box {
   width: var(--primitives-size-icon-6);
   height: var(--primitives-size-icon-6);
+  border-style: solid;
   border-color: var(--color-border-brand);
   background: transparent;
   border-radius: var(--radius-md);

@@ -9,13 +9,25 @@ function isColorLight(hex: string): boolean {
   return (r * 299 + g * 587 + b * 114) / 1000 > 160
 }
 
+/** Props for the ColorSwatch component. */
 interface ColorSwatchProps {
+  /** Display name of the token (e.g. "background-brand"). */
   name: string
+  /** Hex color value (e.g. "#4F46E5"). */
   value: string
+  /** CSS variable reference (e.g. "var(--color-background-brand)"). */
   varRef: string
+  /** Callback invoked when the user copies the varRef. */
   onCopy?: (text: string) => void
 }
 
+/**
+ * Displays a color swatch with contrast-aware label and copy-to-clipboard functionality.
+ * Text color automatically switches between light/dark based on the background luminance.
+ *
+ * @example
+ * <ColorSwatch name="brand" value="#4F46E5" varRef="var(--color-brand)" onCopy={handleCopy} />
+ */
 export const ColorSwatch = memo(function ColorSwatch({ name, value, varRef, onCopy }: ColorSwatchProps) {
   const light = isColorLight(value)
 
