@@ -75,17 +75,26 @@ None currently — requirements are clear, roadmap is defined.
 
 ## Blockers
 
-**Phase 0 Discovery:** Existing codebase has 52 token purity violations (hardcoded values) that need fixing before Phase 1 execution.
+**Phase 0 Discovery:** Existing codebase has 52 token purity violations requiring designer approval before Phase 1 execution.
 
-**Action Required:** Token gap remediation needed:
-1. Add missing shadow, gradient, and SVG stroke tokens to `tokens.css`
-2. Replace 52 hardcoded hex/opacity/px values in `showcase.css` with token references
-3. Refactor inline styles in `App.tsx` to use CSS classes
-4. Consolidate duplicate CSS rules
+**Designer Approval Required** (see `.planning/TOKEN-GAP-ANALYSIS.md`):
+1. **Shadow token scale** (5 light + 5 dark values) - 18 instances
+2. **Gradient definitions** (3 gradients) - 6 instances  
+3. **SVG stroke scale** (5 values: 20-100px) - 5 instances
+4. **Extended opacity** (0.25 value) - 2 instances
 
-**Estimated Effort:** ~9 hours of refactoring
+**Immediate Actions (No Approval Needed):**
+- 28 hardcoded values can map to existing tokens
+- All color hex values have exact token matches
+- Ready to refactor once designer approves new tokens
 
-See: `.planning/PHASE-0-CODE-REVIEW.md` for full analysis.
+**Estimated Effort:** 
+- Designer review: 30 min meeting
+- Token implementation: 2 hours (after approval)
+- Code refactoring: 4 hours
+- Testing: 1 hour
+
+See: `.planning/TOKEN-GAP-ANALYSIS.md` for designer-ready proposals.
 
 ---
 
