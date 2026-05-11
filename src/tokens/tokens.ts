@@ -423,7 +423,8 @@ export const typography = {
   "font-family-article": "Inter",
   "font-family-code": "Roboto Mono",
   "font-family-data": "Roboto Mono",
-  "font-family-kbd": "Roboto Mono"
+  "font-family-kbd": "Roboto Mono",
+  "letter-spacing-uppercase": 0.5
 } as const;
 
 export const typographyDesktop = {
@@ -479,7 +480,8 @@ export const typographyDesktop = {
   "font-family-article": "Inter",
   "font-family-code": "Roboto Mono",
   "font-family-data": "Roboto Mono",
-  "font-family-kbd": "Roboto Mono"
+  "font-family-kbd": "Roboto Mono",
+  "letter-spacing-uppercase": 0.5
 } as const;
 
 export const typographyMobile = {
@@ -535,7 +537,8 @@ export const typographyMobile = {
   "font-family-article": "Inter",
   "font-family-code": "Roboto Mono",
   "font-family-data": "Roboto Mono",
-  "font-family-kbd": "Roboto Mono"
+  "font-family-kbd": "Roboto Mono",
+  "letter-spacing-uppercase": 0.5
 } as const;
 
 export const responsive = {

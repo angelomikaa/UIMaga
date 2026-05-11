@@ -32,7 +32,7 @@
   font-weight: var(--typography-font-weight-label);
   opacity: 0.8;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: var(--typography-letter-spacing-uppercase);
 }
 
 .swatch-value {

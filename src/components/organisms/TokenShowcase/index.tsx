@@ -1,13 +1,18 @@
 import { memo } from 'react'
 import { spacing, radius, opacity, borderWidth, blur } from '../../../tokens'
 
+/** Shape preview size in pixels — derived from --primitives-size-spacing-11 (80px) */
 const SHAPE_SIZE = 80
+/** SVG corner radius — matches --radius-md (8px) */
+const SHAPE_RADIUS = 8
+/** Scale factors for each spacing shape category */
 const SHAPE_SCALES: Record<string, number> = {
   inset: 0.5, gap: 0.6, stack: 0.6, layout: 0.35,
 }
 
 function SpacingShape({ type, value, scale }: { type: string; value: number; scale: number }) {
   const s = value * scale
+  /** Minimum pixel size for SVG shape visibility */
   const min = 1.5
 
   if (type === 'inset') {
@@ -15,7 +20,7 @@ function SpacingShape({ type, value, scale }: { type: string; value: number; sca
     const innerSize = SHAPE_SIZE - inset * 2
     return (
       <svg width={SHAPE_SIZE} height={SHAPE_SIZE} viewBox={`0 0 ${SHAPE_SIZE} ${SHAPE_SIZE}`}>
-        <rect x={0} y={0} width={SHAPE_SIZE} height={SHAPE_SIZE} rx={8} className="spacing-shape-outline" />
+        <rect x={0} y={0} width={SHAPE_SIZE} height={SHAPE_SIZE} rx={SHAPE_RADIUS} className="spacing-shape-outline" />
         {value > 0 && <rect x={inset} y={inset} width={Math.max(innerSize, 2)} height={Math.max(innerSize, 2)} rx={4} className="spacing-shape-indicator" />}
         <rect x={inset} y={inset} width={Math.max(innerSize, 2)} height={Math.max(innerSize, 2)} rx={4} className="spacing-shape-fill" />
       </svg>
@@ -52,7 +57,7 @@ function SpacingShape({ type, value, scale }: { type: string; value: number; sca
     const innerH = SHAPE_SIZE - margin * 2
     return (
       <svg width={SHAPE_SIZE} height={SHAPE_SIZE} viewBox={`0 0 ${SHAPE_SIZE} ${SHAPE_SIZE}`}>
-        <rect x={0} y={0} width={SHAPE_SIZE} height={SHAPE_SIZE} rx={8} className="spacing-shape-outline" />
+        <rect x={0} y={0} width={SHAPE_SIZE} height={SHAPE_SIZE} rx={SHAPE_RADIUS} className="spacing-shape-outline" />
         {value > 0 && <>
           <rect x={0} y={0} width={margin} height={SHAPE_SIZE} rx={4} className="spacing-shape-indicator" />
           <rect x={SHAPE_SIZE - margin} y={0} width={margin} height={SHAPE_SIZE} rx={4} className="spacing-shape-indicator" />

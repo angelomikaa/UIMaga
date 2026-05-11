@@ -18,7 +18,7 @@
 
 /* === Gradients === */
 --gradient-header-light: linear-gradient(135deg, var(--color-background-surface-primary) 0%, var(--color-background-brand-subtle) 100%);
---gradient-header-dark: linear-gradient(135deg, #070B12 0%, #0D1117 50%, #070B12 100%);
+--gradient-header-dark: linear-gradient(135deg, var(--primitives-color-grey-950) 0%, var(--color-background-surface-primary) 50%, var(--primitives-color-grey-950) 100%);
 --gradient-hero-glow: radial-gradient(ellipse at center, var(--color-background-brand-subtle) 0%, transparent 70%);
 
 /* === SVG Strokes === */
@@ -408,6 +408,13 @@
   --typography-font-family-code: 'Roboto Mono', sans-serif;
   --typography-font-family-data: 'Roboto Mono', sans-serif;
   --typography-font-family-kbd: 'Roboto Mono', sans-serif;
+
+  /* === Typography - Letter Spacing === */
+  --typography-letter-spacing-uppercase: 0.5px;
+
+  /* === Extended Effects === */
+  --color-effect-glow-brand-soft: rgba(88, 92, 252, 0.1);
+  --primitives-color-alpha-light-6-pct: rgba(255, 255, 255, 0.06);
 
   /* === Typography - Desktop === */
   --typography-desktop-font-size-display-lg: 48px;

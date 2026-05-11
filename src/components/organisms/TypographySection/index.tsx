@@ -64,7 +64,7 @@ const TypographyShowcase = memo(function TypographyShowcase({ families, sizes, w
   const sizeTiers = ['2xl', 'xl', 'lg', 'md', 'sm', 'xs']
 
   const tableRows = typoCategories.map((cat) => {
-    const family = families[cat] || families['heading'] || 'Inter'
+    const family = families[cat] || families['heading'] || typography['font-family-heading']
     const weight = weights[cat] || weights[cat + '-strong'] || 400
     const cells = sizeTiers.map((tier) => {
       const size = sizes[cat + '-' + tier]
@@ -87,7 +87,7 @@ const TypographyShowcase = memo(function TypographyShowcase({ families, sizes, w
           {Object.entries(families).map(([name, family]) => (
             <div key={name} className="typo-family-item" style={{ fontFamily: family }}>
               <span className="typo-family-name">{name}</span>
-              <span className="typo-family-value" style={{ fontFamily: 'Inter' }}>{family}</span>
+              <span className="typo-family-value" style={{ fontFamily: 'var(--typography-font-family-body)' }}>{family}</span>
             </div>
           ))}
         </div>
@@ -138,7 +138,7 @@ const TypographyShowcase = memo(function TypographyShowcase({ families, sizes, w
         <div className="typo-weight-list">
           {Object.entries(weights).map(([name, weight]) => (
             <div key={name} className="typo-weight-item">
-              <span className="typo-weight-preview" style={{ fontWeight: weight, fontFamily: 'Inter' }}>
+              <span className="typo-weight-preview" style={{ fontWeight: weight, fontFamily: 'var(--typography-font-family-heading)' }}>
                 Aa
               </span>
               <span className="typo-weight-meta">

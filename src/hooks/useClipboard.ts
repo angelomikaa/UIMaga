@@ -21,9 +21,10 @@ export function useClipboard(timeout = 2000) {
       clearTimeout(timerRef.current)
       timerRef.current = setTimeout(() => setCopied(false), timeout)
       return true
-    } catch {
-      return false
-    }
+ } catch (err) {
+ console.warn('[useClipboard] Copy failed:', err)
+ return false
+ }
   }, [timeout])
 
   return { copied, copy }

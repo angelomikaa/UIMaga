@@ -18,7 +18,7 @@
   box-shadow: var(--shadow-lg);
 }
 
-.error-boundry-title {
+.error-boundary-title {
   font-size: var(--typography-font-size-heading-md);
   font-weight: var(--typography-font-weight-heading-strong);
   color: var(--color-text-error);

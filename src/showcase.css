@@ -115,7 +115,7 @@
 [data-theme='dark'] .showcase-header {
   background: var(--gradient-header-dark);
   border-bottom-color: var(--color-border-brand-subtle);
-  box-shadow: var(--shadow-dark-lg), 0 0 80px rgba(88, 92, 252, 0.1);
+  box-shadow: var(--shadow-dark-lg), 0 0 80px var(--color-effect-glow-brand-soft);
 }
 
 .showcase-brand {
@@ -165,7 +165,7 @@
   font-size: var(--typography-font-size-label-sm);
   font-weight: var(--typography-font-weight-label);
   margin: 0;
-  letter-spacing: 0.5px;
+  letter-spacing: var(--typography-letter-spacing-uppercase);
   text-transform: uppercase;
 }
 
@@ -429,7 +429,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--spacing-gap-2xs);
-  box-shadow: var(--shadow-md), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  box-shadow: var(--shadow-md), inset 0 1px 0 var(--primitives-color-alpha-light-6-pct);
 }
 
 .typo-family-name {
@@ -437,7 +437,7 @@
   font-weight: var(--typography-font-weight-overline);
   color: var(--color-text-tertiary);
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: var(--typography-letter-spacing-uppercase);
 }
 
 .typo-family-value {
@@ -464,7 +464,7 @@
   font-weight: var(--typography-font-weight-overline);
   color: var(--color-text-tertiary);
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: var(--typography-letter-spacing-uppercase);
   text-align: center;
   border-left: var(--border-width-default) solid var(--color-border-default);
   border-bottom: var(--border-width-default) solid var(--color-border-default);
@@ -491,7 +491,7 @@
   font-weight: var(--typography-font-weight-overline);
   color: var(--color-text-tertiary);
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: var(--typography-letter-spacing-uppercase);
 }
 
 .typo-table-cell {
@@ -542,7 +542,7 @@
   text-align: center;
   min-height: var(--spacing-layout-2xl);
   justify-content: space-between;
-  box-shadow: var(--shadow-md), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  box-shadow: var(--shadow-md), inset 0 1px 0 var(--primitives-color-alpha-light-6-pct);
 }
 
 .typo-weight-preview {
@@ -563,7 +563,7 @@
   font-weight: var(--typography-font-weight-title);
   color: var(--color-text-tertiary);
   text-transform: uppercase;
-  letter-spacing: 0.5px;
+  letter-spacing: var(--typography-letter-spacing-uppercase);
 }
 
 .typo-weight-val {
@@ -862,6 +862,7 @@
 
 /* === Responsive === */
 
+/* Derived from --responsive-xs-breakpoint-max-width (767px) */
 @media (max-width: 767px) {
   .showcase-header {
     flex-direction: column;
@@ -891,6 +892,7 @@
   }
 }
 
+/* Derived from --responsive-sm-breakpoint-max-width (1023px) */
 @media (min-width: 768px) and (max-width: 1023px) {
   .showcase-content {
     padding: var(--spacing-inset-lg) var(--spacing-inset-xl);
